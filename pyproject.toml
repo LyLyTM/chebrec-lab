@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chebrec-lab"
+version = "0.1.0"
+description = "Exact simulation of recovery of iterated antiderivatives from noisy Chebyshev coefficients and boundary moments (arXiv:2612.28326)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["chebrec_lab"]
